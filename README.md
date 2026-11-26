@@ -2,6 +2,8 @@
 
 **English** | [简体中文](./README_ZH.md)
 
+Fork of [`agy-ptc`](https://github.com/Aliothmoon/agy-ptc) by [Aliothmoon](https://github.com/Aliothmoon), MIT licensed.
+
 **Programmatic Tool Calling (Code Mode) Runtime & Plugin for Google Antigravity CLI (`agy`)**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -65,7 +67,7 @@ flowchart LR
 ### 1. Build & Install
 
 ```bash
-git clone https://github.com/aliothmoon/agy-ptc.git
+git clone https://github.com/oocsng/agy-ptc.git
 cd agy-ptc
 
 # macOS / Linux

@@ -2,6 +2,8 @@
 
 [English](./README.md) | **简体中文**
 
+本项目 fork 自 [Aliothmoon](https://github.com/Aliothmoon) 的 [`agy-ptc`](https://github.com/Aliothmoon/agy-ptc)，采用 MIT 许可证。
+
 **面向 Google Antigravity CLI (`agy`) 的编程式工具调用（Code Mode / PTC）运行时与插件**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -65,7 +67,7 @@ flowchart LR
 ### 1. 编译并安装插件
 
 ```bash
-git clone https://github.com/aliothmoon/agy-ptc.git
+git clone https://github.com/oocsng/agy-ptc.git
 cd agy-ptc
 
 # macOS / Linux

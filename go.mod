@@ -1,4 +1,4 @@
-module github.com/aliothmoon/agy-ptc
+module github.com/oocsng/agy-ptc
 
 go 1.27.1
 

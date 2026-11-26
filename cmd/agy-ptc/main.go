@@ -20,13 +20,13 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/aliothmoon/agy-ptc/internal/bench"
-	"github.com/aliothmoon/agy-ptc/internal/snapshot"
-	"github.com/aliothmoon/agy-ptc/internal/version"
 	"github.com/aliothmoon/mcplex/pkg/audit"
 	"github.com/aliothmoon/mcplex/pkg/mcpserver"
 	ptcruntime "github.com/aliothmoon/mcplex/pkg/runtime"
 	"github.com/aliothmoon/mcplex/pkg/tui"
+	"github.com/oocsng/agy-ptc/internal/bench"
+	"github.com/oocsng/agy-ptc/internal/snapshot"
+	"github.com/oocsng/agy-ptc/internal/version"
 )
 
 const pluginName = "agy-ptc"

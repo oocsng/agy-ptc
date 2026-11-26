@@ -11,11 +11,11 @@
     "Search across the codebase, correlate symbol definitions, and run build + test checks concurrently"
   ],
   "author": {
-    "name": "Aliothmoon",
-    "url": "https://github.com/aliothmoon/agy-ptc"
+    "name": "oocsng",
+    "url": "https://github.com/oocsng/agy-ptc"
   },
-  "homepage": "https://github.com/aliothmoon/agy-ptc",
-  "repository": "https://github.com/aliothmoon/agy-ptc",
+  "homepage": "https://github.com/oocsng/agy-ptc",
+  "repository": "https://github.com/oocsng/agy-ptc",
   "license": "MIT",
   "keywords": [
     "antigravity",
